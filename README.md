@@ -1,4 +1,4 @@
-# SightSpeak starter prototype
+# sightspeak
 
 Responsive web app starter for VS Code / Antigravity. It includes browser camera access, client-side COCO-SSD object detection, left/centre/right labels, browser speech recognition/synthesis where supported, and OCR using Tesseract.
 
